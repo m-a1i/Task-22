@@ -1,0 +1,13 @@
+{
+  "name": "secure-validation-captcha-form",
+  "version": "1.0.0",
+  "description": "Secure validation ecosystem holding math captcha framework protections",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.2.0"
+  }
+}
